@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>¿Sabías qué? - Michael Jackson</title>
+    <style>
+        body { background-color: #000000; color: #FFFFFF; font-family: Arial, sans-serif; margin: 0; display: flex; }
+        
+        nav { width: 200px; background-color: #333333; padding: 20px; height: 100vh; border-right: 3px solid #800020; position: fixed; }
+        nav a { display: block; color: #D4AF37; text-decoration: none; margin-bottom: 15px; font-weight: bold; }
+        nav a:hover { color: #FFFFFF; }
+
+        main { padding: 40px; margin-left: 240px; flex-grow: 1; }
+        h1 { color: #800020; margin-bottom: 30px; }
+        
+        .grid-container { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        
+        .fact-box { border: 2px solid #D4AF37; padding: 20px; border-radius: 8px; background-color: #111111; }
+        
+        /* Clase con medidas fijas para las imágenes */
+        .fact-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 4px;
+            margin-top: 15px;
+            border: 1px solid #D4AF37;
+        }
+        
+        .fact-title { color: #D4AF37; font-weight: bold; font-size: 1.2em; display: block; margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="biografia.html">Biografía</a>
+        <a href="discografia.html">Discografía y Álbumes</a>
+        <a href="canciones_famosas.html">Canciones más famosas</a>
+        <a href="canciones_menos_conocidas.html">Canciones menos conocidas</a>
+        <a href="sabias_que.html">¿Sabías qué?</a>
+        <a href="humanitaria.html">Obras de caridad</a>
+        <a href="accidentes.html">Accidentes y controversias</a>
+        <a href="acusaciones.html">Accidentes contra Michael</a>
+        <a href="legado.html">El regreso de Michael</a>
+    </nav>
+
+    <main>
+        <h1>¿Sabías qué?</h1>
+        
+        <div class="grid-container">
+            <div class="fact-box">
+    <span class="fact-title">El nacimiento del Moonwalk</span>
+    <p>Aunque Michael lo perfeccionó y lo convirtió en su sello personal durante el especial Motown 25 en 1983, el paso no fue inventado por él; se basó en técnicas de baile callejero anteriores, pero su ejecución técnica lo elevó a nivel de arte mundial..</p>
+    
+    <img src="https://i.pinimg.com/originals/04/c7/78/04c778143fa0c047b8b0c15f5c029ae9.gif" 
+         alt="Moonwalk de Michael Jackson" 
+         class="fact-image">
+</div>
+            <div class="fact-box">
+                <span class="fact-title">Récords Guinness</span>
+                <p>Michael posee múltiples récords, incluyendo el de <strong>"Artista más exitoso de todos los tiempos"</strong> y el de <strong>"Álbum más vendido de la historia"</strong> por Thriller, con ventas estimadas que superan los 70 millones de copias en todo el mundo..</p>
+                <img src="https://i.pinimg.com/736x/96/c2/38/96c238cd686a96788c90572079081a18.jpg" alt="Zapatos MJ" class="fact-image">
+            </div>
+
+            <div class="fact-box">
+                <span class="fact-title">Neverland</span>
+                <p>Su rancho no era solo una casa; era un parque temático privado con zoológico, rueda de la fortuna y cine, diseñado para recuperar la infancia que él no pudo tener.</p>
+                <img src="https://i.pinimg.com/1200x/13/0d/84/130d84f941e8f82f9cbcc8f304dfbc4f.jpg" alt="Thriller" class="fact-image">
+            </div>
+
+            <div class="fact-box">
+                <span class="fact-title">Animales exóticos</span>
+                <p>Fue famoso por sus mascotas poco convencionales, siendo la más conocida Bubbles, un chimpancé que lo acompañó en giras y apariciones públicas durante los años 80.</p>
+                <img src="https://i.pinimg.com/1200x/c8/e2/c3/c8e2c3ec3568cbe6bfb9db2e1114e2d4.jpg" alt="Neverland" class="fact-image">
+            </div>
+
+          <div class="fact-box">
+                <span class="fact-title">Videos revolucionarios</span>
+                <p>Sus cortometrajes musicales cambiaron la industria. Thriller (1983) es considerado el video musical más influyente de la historia, introduciendo una narrativa cinematográfica con presupuesto de película.</p>
+                <img src="https://i.pinimg.com/1200x/e1/f1/69/e1f16908fc96e0da6b5ccca626d99e64.jpg" alt="Thriller" class="fact-image">
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Discografía y Álbumes - Michael Jackson</title>
+    <style>
+        body { background-color: #000000; color: #FFFFFF; font-family: Arial, sans-serif; margin: 0; display: flex; }
+        
+        nav { width: 200px; background-color: #333333; padding: 20px; height: 100vh; border-right: 3px solid #800020; }
+        nav a { display: block; color: #D4AF37; text-decoration: none; margin-bottom: 15px; font-weight: bold; }
+        nav a:hover { color: #FFFFFF; }
+
+        main { padding: 40px; flex-grow: 1; }
+        h1, h2 { color: #800020; }
+        
+        .hero-box { border: 2px solid #D4AF37; padding: 20px; text-align: center; margin-bottom: 20px; }
+        .hero-box img { max-width: 150px; height: auto; margin: 10px; }
+        
+        /* Estilos de la tabla */
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; color: #FFFFFF; }
+        th, td { border: 1px solid #D4AF37; padding: 12px; text-align: left; }
+        th { background-color: #333333; color: #D4AF37; }
+        
+        .album-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 20px; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="biografia.html">Biografía</a>
+        <a href="discografia.html">Discografía y Álbumes</a>
+        <a href="canciones_famosas.html">Canciones más famosas</a>
+        <a href="canciones_menos_conocidas.html">Canciones menos conocidas</a>
+        <a href="sabias_que.html">¿Sabías qué?</a>
+        <a href="humanitaria.html">Obras de caridad</a>
+        <a href="accidentes.html">Accidentes y controversias</a>
+        <a href="acusaciones.html">Acusaciones contra Michael</a>
+        <a href="legado.html">El regreso de Michael</a>
+    </nav>
+
+    <main>
+        <h1>Discografía y Álbumes</h1>
+        
+        <div class="hero-box">
+            <h2>Álbumes más importantes</h2>
+            <table>
+                <tr>
+                    <th>Álbum</th>
+                    <th>Año</th>
+                    <th>Canciones Principales</th>
+                    <th>Ventas/Premios</th>
+                </tr>
+                <tr>
+                    <td>Thriller</td>
+                    <td>1982</td>
+                    <td>Thriller, Billie Jean, Beat It</td>
+                    <td>Álbum más vendido de la historia; revolucionó los videoclips como cortometrajes.</td>
+                </tr>
+                <tr>
+                    <td>Bad</td>
+                    <td>1987</td>
+                    <td>Bad, Smooth Criminal</td>
+                    <td>Primer álbum en producir cinco sencillos número 1 en Billboard</td>
+                </tr>
+                <tr>
+                    <td>Dangerous</td>
+                    <td>1991</td>
+                    <td>Black or White, Heal the World</td>
+                    <td>Introdujo sonidos de New Jack Swing; reforzó su imagen humanitaria.</td>
+                </tr>
+                <tr>
+                    <td>History</td>
+                    <td>1995</td>
+                    <td>Scream, Earth Song</td>
+                    <td>Álbum doble que exploró temas personales y sociales.</td>
+                </tr>
+                <tr>
+                    <td>Invincible</td>
+                    <td>2001</td>
+                    <td>You Rock My World, Butterflies</td>
+                    <td>Su último álbum de estudio en vida, marcando una etapa de madurez.</td>
+                </tr>
+            </table>
+        </div>
+
+        <div class="hero-box">
+            <h2>Portadas de Álbumes</h2>
+            <div class="album-grid">
+                <img src="https://i.pinimg.com/736x/b0/a0/21/b0a02192df090f248cf227b9e1905a76.jpg" alt="Thriller">
+                <img src="https://i.pinimg.com/736x/55/6d/ff/556dffcc34e3d56be92c32af66cd6a62.jpg" alt="Bad">
+                <img src="https://i.pinimg.com/1200x/30/0f/cb/300fcb29c422206982e538c9f15f4651.jpg" alt="Dangerous">
+                <img src="https://i.pinimg.com/1200x/9c/b9/ef/9cb9efe8cb47f43f4c21e5abbf8f7e28.jpg" alt="Dangerous">
+                <img src="https://i.pinimg.com/736x/f9/f5/c4/f9f5c47d9b767e704875a83daa8c7d12.jpg" alt="Dangerous">
+            </div>
+        </div>
+    </main>
+
+</body>
+</html>
